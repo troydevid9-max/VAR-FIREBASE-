@@ -9,7 +9,7 @@ const WA_NUMBER = '+2348066477021';
 const DB_PATH   = 'products';
 
 // ─── DEFAULT PRODUCTS (used only if Firebase is empty) ───────────────────────
-const DEFAULT_PRODUCTS = [
+const DEFAULT_PRODUCTS = [ 
   // ORIGINALS
   { id:1,  category:'perfume',    name:'Gold Perfume',              price:8000,  rating:5, reviews:42, image:'/IMAGES/black perfume.jpg',   description:'A bold, luxurious fragrance with warm gold undertones. Long-lasting and unforgettable.',                          popular:true,  views:0 },
   { id:2,  category:'bags',       name:'Ladies Bags',               price:9800,  rating:4, reviews:28, image:'/IMAGES/expensive bag.jpg',   description:'Elegant and spacious ladies bag. Perfect for work, school, or outings.',                                          popular:true,  views:0 },
